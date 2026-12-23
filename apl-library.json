@@ -1,0 +1,20 @@
+{
+  "name": "autocrop",
+  "package": "autocrop",
+  "version": "1.0.0",
+  "title": "مكتبة autocrop للغة APL",
+  "description": "مكتبة autocrop للغة APL. كلمات عربية للغة APL تلف حزمة autocrop.",
+  "entry": "autocrop_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "autocrop"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "autocrop"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-autocrop"
+}
